@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Practice Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header data-component="SiteHeader" data-element="header">
+        <div class="logo" data-element="logo">MyBrandName</div>
+        <nav data-component="MainNav" data-element="navigation">
+            <ul data-element="nav-list">
+                <li data-element="nav-item"><a href="#home" data-element="nav-link">Home</a></li>
+                <li data-element="nav-item"><a href="#features" data-element="nav-link">Features</a></li>
+                <li data-element="nav-item"><a href="#about" data-element="nav-link">About Us</a></li>
+                <li data-element="nav-item"><a href="#contact" data-element="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="cta-header" data-element="sign-up" data-action="sign-up">Sign Up</button>
+    </header>
+
+    <main>
+        <section id="home" class="hero" data-component="HeroSection" data-element="hero">
+            <h1 data-element="headline">Innovative Solutions for a Modern World</h1>
+            <p data-element="tagline">A short, compelling tagline to introduce the product or service.</p>
+            <button class="cta-primary" data-element="get-started" data-action="get-started">Get Started Today</button>
+        </section>
+
+        <section id="features" class="section-padded" data-component="FeaturesSection" data-element="features">
+            <h2 data-element="section-title">Our Core Features</h2>
+            <div class="feature-grid" data-element="feature-list">
+                <article class="feature-card" data-element="feature-card">
+                    <h3 data-element="feature-title">Feature Title One</h3>
+                    <p data-element="feature-description">Detailed description of the first feature. Great for hover effects.</p>
+                </article>
+                <article class="feature-card" data-element="feature-card">
+                    <h3 data-element="feature-title">Feature Title Two</h3>
+                    <p data-element="feature-description">Detailed description of the second feature. Try adding a simple animation.</p>
+                </article>
+                <article class="feature-card" data-element="feature-card">
+                    <h3 data-element="feature-title">Feature Title Three</h3>
+                    <p data-element="feature-description">Detailed description of the third feature. Practice CSS transitions.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="section-padded bg-light" data-component="AboutSection" data-element="about">
+            <h2 data-element="section-title">What Our Clients Say</h2>
+            <blockquote class="testimonial" data-element="testimonial">
+                "The best platform we've ever used. It significantly boosted our productivity."
+                <footer data-element="testimonial-footer">— Jane Doe, Tech CEO</footer>
+            </blockquote>
+            <img src="placeholder.jpg" alt="Team photo placeholder" class="image-full-width" data-element="team-photo">
+        </section>
+
+        <section id="contact" class="section-padded" data-component="ContactSection" data-element="contact">
+            <h2 data-element="section-title">Get In Touch</h2>
+            <form id="contact-form" data-element="contact-form">
+                <input type="text" placeholder="Your Name" required data-element="name-input">
+                <input type="email" placeholder="Your Email" required data-element="email-input">
+                <textarea placeholder="Your Message" data-element="message-input"></textarea>
+                <button type="submit" class="cta-primary" data-element="send-message" data-action="send-message">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer data-component="SiteFooter" data-element="footer">
+        <div class="footer-links" data-element="footer-links">
+            <div class="footer-col" data-element="footer-col-company">
+                <h4 data-element="footer-title">Company</h4>
+                <ul data-element="footer-list">
+                    <li data-element="footer-item"><a href="#" data-element="footer-link">About</a></li>
+                    <li data-element="footer-item"><a href="#" data-element="footer-link">Careers</a></li>
+                    <li data-element="footer-item"><a href="#" data-element="footer-link">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-element="footer-col-support">
+                <h4 data-element="footer-title">Support</h4>
+                <ul data-element="footer-list">
+                    <li data-element="footer-item"><a href="#" data-element="footer-link">Help Center</a></li>
+                    <li data-element="footer-item"><a href="#" data-element="footer-link">Privacy Policy</a></li>
+                    <li data-element="footer-item"><a href="#" data-element="footer-link">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright" data-element="copyright">
+            <p data-element="copyright-text">&copy; 2025 Coding Test Project. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
